@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shubham Chavan | Cloud & Infrastructure Engineer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #080d19;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+:root {
+    --blue: #38bdf8;
+    --card: #111827;
+    --muted: #9ca3af;
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 0;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--blue);
+}
+
+nav a {
+    text-decoration: none;
+    color: #ddd;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.tagline {
+    color: var(--blue);
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.hero p {
+    color: var(--muted);
+    margin: 20px 0;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--blue);
+    color: #07111e;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    margin: 10px 10px 0 0;
+}
+
+.btn.outline {
+    background: transparent;
+    color: var(--blue);
+    border: 1px solid var(--blue);
+}
+
+section {
+    padding: 75px 0;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.section-title span {
+    color: var(--blue);
+}
+
+.about-text {
+    color: var(--muted);
+    max-width: 850px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid #263449;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+.card h3 {
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+.card p, .card li {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    padding: 10px 18px;
+    background: #142238;
+    color: var(--blue);
+    border: 1px solid #29425e;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+.timeline {
+    border-left: 2px solid var(--blue);
+    padding-left: 25px;
+}
+
+.timeline .card {
+    margin-bottom: 20px;
+}
+
+.date {
+    color: var(--blue);
+    font-size: 13px;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #263449;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    section {
+        padding: 50px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">Shubham.</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="tagline">CLOUD & INFRASTRUCTURE ENGINEER</div>
+
+        <h1>Hi, I'm <span>Shubham Chavan</span></h1>
+
+        <p>
+            Cloud and Infrastructure professional at Wipro,
+            passionate about Microsoft Azure, AWS, cloud technologies,
+            infrastructure operations and automation.
+            Always learning and exploring new technologies.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+        <a href="#about" class="btn outline">Explore Portfolio</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+
+    <p class="about-text">
+        I am Shubham Madhav Chavan, a Cloud and Infrastructure
+        professional currently working at Wipro in Infrastructure
+        Operations. I have practical exposure to Microsoft Azure,
+        Microsoft Entra ID, virtual machines, server alert monitoring,
+        incident management and infrastructure support.
+
+        I am currently pursuing MCA at D. Y. Patil Institute of
+        Master of Computer Applications and Management, Akurdi, Pune.
+
+        I am passionate about cloud computing, AWS, Azure, DevOps
+        and automation. I enjoy learning new technologies and
+        continuously improving my technical skills.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">Technical <span>Skills</span></h2>
+
+    <div class="skills">
+        <span class="skill">Microsoft Azure</span>
+        <span class="skill">AWS</span>
+        <span class="skill">Microsoft Entra ID</span>
+        <span class="skill">Azure Virtual Machines</span>
+        <span class="skill">Server Monitoring</span>
+        <span class="skill">ServiceNow</span>
+        <span class="skill">Incident Management</span>
+        <span class="skill">Windows Server</span>
+        <span class="skill">Linux</span>
+        <span class="skill">Python</span>
+        <span class="skill">Java</span>
+        <span class="skill">SQL</span>
+        <span class="skill">HTML & CSS</span>
+        <span class="skill">Git & GitHub</span>
+        <span class="skill">Selenium</span>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+    <h2 class="section-title">Work <span>Experience</span></h2>
+
+    <div class="timeline">
+        <div class="card">
+            <div class="date">2026 – Present</div>
+            <h3>Wipro</h3>
+            <h4>Cloud & Infrastructure Operations</h4>
+            <p>Infrastructure Operations Center (IOC)</p>
+            <br>
+            <ul>
+                <li>Monitoring server alerts and infrastructure health.</li>
+                <li>Microsoft Azure VM troubleshooting and support.</li>
+                <li>Microsoft Entra ID administration support.</li>
+                <li>Incident triage and resolution using ServiceNow.</li>
+                <li>Working with INC and SCTASK tickets.</li>
+                <li>Application registration and client secret management.</li>
+                <li>Certificate renewal and documentation.</li>
+                <li>Supporting change management and RFC activities.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2 class="section-title">My <span>Education</span></h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>MCA</h3>
+            <p>D. Y. Patil Institute of Master of Computer Applications
+            and Management, Akurdi, Pune.</p>
+            <p>Currently pursuing MCA – Second Year.</p>
+            <p>First Year GPA: 8.03</p>
+        </div>
+
+        <div class="card">
+            <h3>Bachelor of Computer Science</h3>
+            <p>College of Computer Science and Information Technology,
+            Latur.</p>
+            <p>CGPA: 8.8</p>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATION -->
+<section id="certification">
+    <h2 class="section-title">My <span>Certification</span></h2>
+
+    <div class="card">
+        <h3>AWS Certified Cloud Practitioner</h3>
+        <p>Amazon Web Services (AWS)</p>
+        <p>Knowledge of AWS Cloud concepts, core services,
+        security, billing and pricing.</p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Blog Web Application</h3>
+            <p>
+                A web application that allows users to register,
+                log in, create, update and delete blog posts.
+            </p>
+            <br>
+            <p><b>Technologies:</b> Python, Flask, MySQL,
+            HTML and CSS.</p>
+        </div>
+
+        <div class="card">
+            <h3>Food Waste Reduction & Donation Platform</h3>
+            <p>
+                A platform connecting food donors with NGOs
+                to reduce food wastage and support people
+                in need.
+            </p>
+            <br>
+            <p><b>Technologies:</b> Django, MySQL,
+            HTML, CSS and JavaScript.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="section-title">Let's <span>Connect</span></h2>
+
+    <p>
+        Interested in cloud computing, infrastructure,
+        automation and new opportunities.
+        Let's connect!
+    </p>
+
+    <!-- Replace with your actual details -->
+    <a href="mailto:your-email@example.com" class="btn">
+        Email Me
+    </a>
+
+    <a href="https://www.linkedin.com/" target="_blank"
+       class="btn outline">LinkedIn</a>
+
+    <a href="https://github.com/" target="_blank"
+       class="btn outline">GitHub</a>
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Shubham Chavan | Cloud & Infrastructure Engineer</p>
+    <p>Designed with passion for technology.</p>
+</footer>
+
+</body>
+</html>
